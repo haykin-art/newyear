@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#180d13">
+    <title>Для моей любимой ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="snow" id="snow"></div>
+
+    <!-- Музыка -->
+    <audio id="backgroundMusic" src="music.mp3" loop></audio>
+
+    <button class="music-button" id="musicButton">
+        ♫ 
+    </button>
+
+    <main>
+
+        <!-- ГЛАВА 1 -->
+        <section class="scene active" id="scene1">
+            <div class="intro-content">
+                <p class="eyebrow">31 декабря · Для тебя</p>
+
+                <h1>
+                    Наша история<br>
+                    <span>начинается...</span>
+                </h1>
+
+                <p class="intro-text">
+                    Есть вещи, которые невозможно упаковать
+                    в коробку. Например, воспоминания,
+                    чувства и всё то, что делает нас счастливыми.
+                </p>
+
+                <div class="intro-photo photo-placeholder">
+                    <img src="photos/photo1.jpg" alt="Наше воспоминание">
+                </div>
+
+                <button class="main-button" data-go="2">
+                    Давай вспомним ❤️
+                </button>
+            </div>
+        </section>
+
+
+        <!-- ГЛАВА 2 -->
+        <section class="scene" id="scene2">
+            <div class="chapter-content">
+                <p class="eyebrow">Глава II</p>
+
+                <h2>Моменты, которые хочется сохранить</h2>
+
+                <p class="section-description">
+                    Каждая фотография — маленькая история.
+                    И я хочу, чтобы мы всегда оставались такими же счастливыми!
+                </p>
+
+                <div class="gallery">
+                    <button class="gallery-arrow" id="prevPhoto">
+                        &#10094;
+                    </button>
+
+                    <div class="gallery-frame" id="galleryFrame">
+                        <img id="galleryImage" src="photos/photo1.jpg"
+                             alt="Наше фото">
+                    </div>
+
+                    <button class="gallery-arrow" id="nextPhoto">
+                        &#10095;
+                    </button>
+                </div>
+
+                <p class="photo-counter" id="photoCounter">1 / 1</p>
+
+                <div class="gallery-dots" id="galleryDots"></div>
+
+                <button class="main-button" data-go="3">
+                    Идём дальше
+                </button>
+            </div>
+        </section>
+
+
+        <!-- ГЛАВА 3 -->
+        <section class="scene" id="scene3">
+            <div class="letter-content">
+                <p class="eyebrow">Глава III</p>
+
+                <h2>Самое главное</h2>
+
+                <div class="letter" id="letter">
+                    <p>Моя любимая Саша...</p>
+
+                    <p>
+                        Я долго думал, как сделать этот подарок
+                        особенным. И понял, что самое ценное
+                        для меня — это не вещи и не даты.
+                    </p>
+
+                    <p>
+                        Это наши моменты, наши разговоры,
+                        улыбки, объятия и даже самые обычные дни,
+                        которые становятся особенными,
+                        когда я провожу их с тобой.
+                    </p>
+
+                    <p>
+                        Спасибо тебе за то, что ты есть.
+                        За то, что рядом с тобой хочется
+                        становиться лучше, двигаться вперёд
+                        и создавать ещё больше воспоминаний.
+                    </p>
+
+                    <p>
+                        Я очень тебя люблю. И хочу, чтобы
+                        впереди у нас было ещё много-много
+                        счастливых историй.
+                    </p>
+
+                    <p class="letter-signature">
+                        Твой Рома ❤️
+                    </p>
+                </div>
+
+                <button class="main-button letter-button" id="letterButton">
+                    Идем дальше
+                </button>
+            </div>
+        </section>
+
+
+        <!-- ГЛАВА 4 -->
+        <section class="scene" id="scene4">
+            <div class="final-content">
+
+                <p class="eyebrow">Глава IV · Маленький сюрприз</p>
+
+                <h2>А теперь...</h2>
+
+                <p class="section-description">
+                    Я приготовил для тебя кое-что ещё.
+                </p>
+
+                <div class="gift-area">
+                    <div class="tree">🎄</div>
+
+                    <button class="gift" id="giftButton"
+                            aria-label="Открыть подарок">
+                        <span class="gift-lid"></span>
+                        <span class="gift-box"></span>
+                        <span class="gift-ribbon"></span>
+                        <span class="gift-bow">🎀</span>
+                    </button>
+
+                    <p class="gift-hint" id="giftHint">
+                        Нажми на подарок ✨
+                    </p>
+                </div>
+
+                <div class="surprise hidden" id="surprise">
+                    <h2>С Новым годом, моя любимая!</h2>
+
+                    <p>
+                        Пусть в новом году у тебя будет
+                        ещё больше поводов улыбаться ❤️
+                    </p>
+
+                    <div class="qr-container">
+                        <img
+                            src="./photos/gift-qr.png"
+                            alt="Подарочная карта для Саши"
+                        >
+                    </div>
+
+                    <p class="qr-caption">
+                        Маленький подарок для самой прекрасной девушки.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Увеличение фотографий -->
+    <div class="lightbox hidden" id="lightbox">
+        <button class="lightbox-close" id="closeLightbox">×</button>
+        <img id="lightboxImage" src="" alt="Увеличенное фото">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
